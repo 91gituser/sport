@@ -1,5 +1,15 @@
 [
   {
+    "id": "garmin_25265753473",
+    "date": "2026-12-02",
+    "type": "course",
+    "distance_km": 6.63,
+    "duration_min": 42,
+    "tonnage_kg": null,
+    "notes": "Singapore Running",
+    "source": "garmin"
+  },
+  {
     "id": "garmin_25222966125",
     "date": "2026-11-28",
     "type": "autre",
@@ -45,16 +55,6 @@
     "type": "autre",
     "distance_km": null,
     "duration_min": 97,
-    "tonnage_kg": null,
-    "notes": "HIIT",
-    "source": "garmin"
-  },
-  {
-    "id": "garmin_25147419362",
-    "date": "2026-11-21",
-    "type": "autre",
-    "distance_km": null,
-    "duration_min": 74,
     "tonnage_kg": null,
     "notes": "HIIT",
     "source": "garmin"
