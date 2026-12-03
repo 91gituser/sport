@@ -48,15 +48,5 @@
     "tonnage_kg": null,
     "notes": "Musculation",
     "source": "garmin"
-  },
-  {
-    "id": "garmin_25160637580",
-    "date": "2026-11-22",
-    "type": "autre",
-    "distance_km": null,
-    "duration_min": 97,
-    "tonnage_kg": null,
-    "notes": "HIIT",
-    "source": "garmin"
   }
 ]
