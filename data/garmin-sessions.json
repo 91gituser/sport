@@ -38,15 +38,5 @@
     "tonnage_kg": null,
     "notes": "Singapore Running",
     "source": "garmin"
-  },
-  {
-    "id": "garmin_25168017658",
-    "date": "2026-11-23",
-    "type": "muscu",
-    "distance_km": null,
-    "duration_min": 42,
-    "tonnage_kg": null,
-    "notes": "Musculation",
-    "source": "garmin"
   }
 ]
