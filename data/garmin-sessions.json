@@ -1,5 +1,15 @@
 [
   {
+    "id": "garmin_25315482519",
+    "date": "2026-12-07",
+    "type": "muscu",
+    "distance_km": null,
+    "duration_min": 65,
+    "tonnage_kg": null,
+    "notes": "Musculation",
+    "source": "garmin"
+  },
+  {
     "id": "garmin_25265753473",
     "date": "2026-12-02",
     "type": "course",
