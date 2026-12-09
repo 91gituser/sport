@@ -28,15 +28,5 @@
     "tonnage_kg": null,
     "notes": "Singapore Running",
     "source": "garmin"
-  },
-  {
-    "id": "garmin_25222966125",
-    "date": "2026-11-28",
-    "type": "autre",
-    "distance_km": null,
-    "duration_min": 79,
-    "tonnage_kg": null,
-    "notes": "HIIT",
-    "source": "garmin"
   }
 ]
