@@ -1,5 +1,15 @@
 [
   {
+    "id": "garmin_25341045069",
+    "date": "2026-12-09",
+    "type": "course",
+    "distance_km": 8.96,
+    "duration_min": 59,
+    "tonnage_kg": null,
+    "notes": "Singapore - Run Seuil",
+    "source": "garmin"
+  },
+  {
     "id": "garmin_25325785109",
     "date": "2026-12-08",
     "type": "course",
