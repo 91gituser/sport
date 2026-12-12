@@ -1,5 +1,15 @@
 [
   {
+    "id": "garmin_25368421224",
+    "date": "2026-12-12",
+    "type": "autre",
+    "distance_km": null,
+    "duration_min": 71,
+    "tonnage_kg": null,
+    "notes": "HIIT",
+    "source": "garmin"
+  },
+  {
     "id": "garmin_25360641891",
     "date": "2026-12-11",
     "type": "autre",
