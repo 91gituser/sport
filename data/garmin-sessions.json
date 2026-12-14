@@ -1,5 +1,15 @@
 [
   {
+    "id": "garmin_25382263527",
+    "date": "2026-12-13",
+    "type": "course",
+    "distance_km": 14.01,
+    "duration_min": 93,
+    "tonnage_kg": null,
+    "notes": "Singapore Running",
+    "source": "garmin"
+  },
+  {
     "id": "garmin_25368421224",
     "date": "2026-12-12",
     "type": "autre",
